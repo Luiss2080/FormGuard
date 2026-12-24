@@ -30,6 +30,25 @@ Captura de la app de demostración incluida en `demo/` (React + Vite), corrida e
   <img src="docs/screenshots/demo.png" width="760" alt="Página de demostración de FormGuard con el formulario de registro y un fragmento de código del hook useFormValidator" />
 </div>
 
+## 📱 Capturas
+
+Demo de `demo/` y ejemplo de `examples/`, corridos en local con datos ficticios:
+
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="docs/screenshots/errores-registro.png"><img src="docs/screenshots/errores-registro.png" width="440" alt="Formulario de registro con mensajes de error en nombre, correo, usuario y contraseña" /></a><br /><sub>Errores por campo, incluida la regla asíncrona que rechaza «admin»</sub></td>
+    <td align="center" width="50%"><a href="docs/screenshots/campos-validos.png"><img src="docs/screenshots/campos-validos.png" width="440" alt="Formulario de registro con todos los campos visibles en verde" /></a><br /><sub>Los mismos campos con valores válidos</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="docs/screenshots/wizard-fecha-invalida.png"><img src="docs/screenshots/wizard-fecha-invalida.png" width="440" alt="Paso 2 del wizard rechazando la fecha 2000-02-31" /></a><br /><sub>Wizard: <code>isDate</code> rechaza una fecha que no existe</sub></td>
+    <td align="center" width="50%"><a href="docs/screenshots/wizard-completado.png"><img src="docs/screenshots/wizard-completado.png" width="440" alt="Ventana con los datos validados en JSON al terminar el wizard" /></a><br /><sub>Wizard terminado, con el payload validado</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="docs/screenshots/ejemplo-accesible.png"><img src="docs/screenshots/ejemplo-accesible.png" width="440" alt="Ejemplo HTML accesible con errores enlazados a cada campo" /></a><br /><sub><code>examples/accessible-form.html</code>, sin framework</sub></td>
+    <td align="center" width="50%"><a href="docs/screenshots/movil.png"><img src="docs/screenshots/movil.png" width="260" alt="Wizard de la demo en una pantalla de 390 píxeles" /></a><br /><sub>El wizard en móvil</sub></td>
+  </tr>
+</table>
+
 ## ✨ Características
 
 | Característica | Detalle |
