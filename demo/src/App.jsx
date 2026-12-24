@@ -358,6 +358,11 @@ function App() {
                   <PasswordStrength password={values.password} />
                   {errors.password && <span className="error-text">{errors.password}</span>}
                 </div>
+                <div className="input-group">
+                  <label className="input-label">Confirmar Contraseña</label>
+                  <input className={`input-field ${getInputStatus('confirm')} ${getShakeClass('confirm')}`} type="password" value={values.confirm} onChange={e => handleChange('confirm', e.target.value)} />
+                  {errors.confirm && <span className="error-text">{errors.confirm}</span>}
+                </div>
                 <button type="submit" className="btn btn-primary" style={{ width: '100%', marginTop: '1rem' }} disabled={isSubmitting}>
                   {isSubmitting ? <><Loader2 className="animate-spin" size={18} /> Validando API...</> : 'Registrarse Ahora'}
                 </button>
