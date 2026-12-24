@@ -11,9 +11,10 @@
   <p>
     <a href="#-inicio-rápido">Inicio rápido</a> ·
     <a href="#-características">Características</a> ·
-    <a href="#-arquitectura">Arquitectura</a> ·
+    <a href="#️-arquitectura">Arquitectura</a> ·
     <a href="#-pruebas">Pruebas</a> ·
-    <a href="#-lo-que-todavía-no-existe">Limitaciones</a>
+    <a href="#-lo-que-todavía-no-existe">Limitaciones</a> ·
+    <a href="#-contribuir">Contribuir</a>
   </p>
 </div>
 
@@ -30,7 +31,7 @@ Captura de la app de demostración incluida en `demo/` (React + Vite), corrida e
   <img src="docs/screenshots/demo.png" width="760" alt="Página de demostración de FormGuard con el formulario de registro y un fragmento de código del hook useFormValidator" />
 </div>
 
-## 📱 Capturas
+### 📱 Más capturas
 
 Demo de `demo/` y ejemplo de `examples/`, corridos en local con datos ficticios:
 
@@ -200,6 +201,11 @@ npm test
 
 Ejecutan **28 pruebas** (`node:test`) sobre reglas, `validateForm` y `validateFormAsync`; todas pasan. El workflow de CI corre `npm test` en Node 18, 20 y 22. El hook de React y la demo no tienen pruebas dentro de esa suite.
 
+## 🔒 Seguridad
+
+- Valida en el navegador, para ayudar a quien completa el formulario. **No reemplaza la validación del servidor**: repite allí las mismas reglas.
+- El demo guarda el borrador del registro en `localStorage` (`wizard_draft`) y lo borra al finalizar. No uses datos reales en el demo.
+
 ## 🚧 Lo que todavía no existe
 
 - No está publicado en npm; el badge y las instrucciones de `npm install formguard` de la versión anterior no eran ciertos.
@@ -209,6 +215,10 @@ Ejecutan **28 pruebas** (`node:test`) sobre reglas, `validateForm` y `validateFo
 - `isEmail`, `isUrl` y `isStrongPassword` son expresiones regulares simples (la contraseña fuerte exige uno de `@$!%*?&` y solo admite esos símbolos); no sustituyen una validación en servidor.
 - Sin validación de objetos anidados ni mensajes internacionalizados.
 - El README anterior decía que `validate()` del hook revisa la asincronía automáticamente; en el código hay que pasar `true`.
+
+## 🤝 Contribuir
+
+¡Las contribuciones son bienvenidas! Para errores o ideas, abre un [issue](../../issues/new). Para cambios de código, haz un fork, crea una rama y envía un pull request explicando qué cambia y cómo lo probaste.
 
 ## 📄 Licencia
 
